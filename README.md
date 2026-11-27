@@ -341,6 +341,13 @@ and a hand-written `.env.local` on other ports, `pnpm tiruan`, `next dev`, then 
 
 All rights reserved. See [LICENSE](LICENSE). AntiKebo is a paid product on the AgentBuff Marketplace; the code is shown here for reference.
 
+## Related
+
+- [Smart Home for AgentBuff](https://github.com/nugrahalabib/agentbuff-tuya-showcase)
+- [AgentBuff](https://github.com/nugrahalabib/agentbuff-showcase)
+- [Absentra](https://github.com/nugrahalabib/Agentbuff-Absentra)
+- [All my work on GitHub](https://github.com/nugrahalabib)
+
 ---
 
 <sub>Made by [Nugraha Labib Mujaddid](https://github.com/nugrahalabib) · [nugrahalabib.com](https://nugrahalabib.com) · [nugrahalabib@gmail.com](mailto:nugrahalabib@gmail.com)</sub>
